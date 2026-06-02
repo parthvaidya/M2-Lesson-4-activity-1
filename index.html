@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Food Menu</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #2dd9b4;
+      padding: 50px;
+      text-align: center;
+    }
+
+    h1 { color: #e91111; }
+
+    /* Sibling Selector - styles the paragraph right after h1 */
+    h1 + p {
+      background: #cdde0a;
+      padding: 15px 40px;
+      border-radius: 12px;
+      color: #e91111;
+      display: inline-block;
+    }
+
+    ul { padding: 0; margin-top: 15px; }
+
+    /* Child Selector - styles only direct li children of ul */
+    ul > li {
+      list-style: square;
+      font-size: 25px;
+      font-weight: bold;
+      color: #000000;
+      padding: 15px 35px;
+      margin: 12px auto;
+      width: 250px;
+      background: #fffce0;
+      border-radius: 12px;
+    }
+
+
+     /* nth-child - highlights the 1rd item as Chef's Special */
+
+    ul li:nth-child(1) {
+      background: #ffe082;
+      color: #e65c00;
+    }
+
+    /* nth-child - highlights the 3rd item as Chef's Special */
+    ul li:nth-child(3) {
+      background: #ffe082;
+      color: #e65c00;
+    }
+
+     /* nth-child - highlights the 5rd item as Chef's Special */
+    ul li:nth-child(5) {
+      background: #ffe082;
+      color: #e65c00;
+    }
+
+      /* nth-child - highlights the 5rd item as Chef's Special */
+    ul li:nth-child(7) {
+      background: #ffe082;
+      color: #e65c00;
+    }
+
+    .desc {
+      color: #000000;
+      margin-top: 30px;
+      font-size: 25px;
+      max-width: 350px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* first-letter - makes the first letter big and bold */
+    .desc::first-letter {
+      font-size: 200%;
+      color: #ff006a;
+      font-weight: bold;
+    }
+
+    .links { margin-top: 50px; }
+
+    /* Hover Effect - links glow when mouse moves over them */
+    a {
+      color: #e65c00;
+      text-decoration: underline #e65c00;
+      font-size: 25px;
+      margin: 0 10px;
+      padding: 10px 20px;
+      border: 2px solid #000000;
+      border-radius: 10px;
+    }
+
+    a:hover {
+      background: #e65c00;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Favorite Food Menu is as follows:</h1>
+  <p>Pick your favourite dish and have the best food!</p>
+
+  <ul>
+    <li>Ramen</li>
+    <li>Chips</li>
+    <li>Tacos — Chef's Special!</li>
+    <li>Burrito</li>
+    <li>Dairy Milk Chocolate</li>
+    <li> Samosas</li>
+    <li>Burger and fries</li>
+  </ul>
+
+  <p class="desc">Good food, great vibes, and zero compromises. What are you trying first?</p>
+
+  <div class="links">
+    <a href="https://www.google.com/?zx=1780380493344">Order Now</a>
+    <a href="https://www.zomato.com/">See More</a>
+  </div>
+</body>
+</html>
